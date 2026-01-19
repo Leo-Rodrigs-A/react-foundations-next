@@ -8,9 +8,6 @@ function Header({title}) {
 export default function HomePage(){
     const names = ["Ada Lovelace", "Grace Hopper", "Margareth Hamilton"];
     
-
-    
-
     return <div>
         <Header title="Develop. Preview. Ship." />
         <ul>
